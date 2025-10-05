@@ -1,0 +1,16 @@
+{
+  "name": "personal",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@google/genai": "^1.21.0",
+    "@opencode-ai/plugin": "^0.13.7"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
